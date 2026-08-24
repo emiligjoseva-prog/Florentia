@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout | Florentia</title>
+  <meta name="description" content="Demo checkout за Florentia.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="checkout">
+
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <div class="loader-flower">✿</div>
+    <h3>Florentia</h3>
+    <p>Flowers with a story</p>
+  </div>
+</div>
+
+<div id="site-header"></div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><span>Florentia</span><span>→</span><span>Checkout</span></div>
+      <span class="eyebrow">Complete your order</span>
+      <h1>Последен чекор.</h1>
+      <p>Demo checkout форма за проектот. Нема вистинско онлајн плаќање.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container checkout-layout">
+
+      <div class="checkout-summary">
+        <span class="eyebrow">Your order</span>
+        <h2>Кошничка</h2>
+        <div id="checkout-cart"></div>
+      </div>
+
+      <form class="glass-form checkout-form" data-validate="checkout">
+
+        <div class="form-grid">
+
+          <div>
+            <label for="co-first">Име *</label>
+            <input id="co-first" type="text" required>
+          </div>
+
+          <div>
+            <label for="co-last">Презиме *</label>
+            <input id="co-last" type="text" required>
+          </div>
+
+          <div>
+            <label for="co-phone">Телефон *</label>
+            <input id="co-phone" type="tel" required>
+          </div>
+
+          <div>
+            <label for="co-email">Email *</label>
+            <input id="co-email" type="email" required>
+          </div>
+
+          <div>
+            <label for="co-address">Адреса *</label>
+            <input id="co-address" type="text" required>
+          </div>
+
+          <div>
+            <label for="co-city">Град *</label>
+            <input id="co-city" type="text" required>
+          </div>
+
+          <div>
+            <label for="co-date">Датум на достава *</label>
+            <input id="co-date" type="date" required>
+          </div>
+
+          <div>
+            <label for="co-payment">Начин на плаќање *</label>
+            <select id="co-payment" required>
+              <option value="">Избери</option>
+              <option>Плаќање при достава</option>
+              <option>Картичка – demo</option>
+            </select>
+          </div>
+
+        </div>
+
+        <button class="btn btn-dark" type="submit">Креирај нарачка</button>
+
+        <div id="checkout-success" class="checkout-success">
+          <strong>🎉 Вашата нарачка е успешно креирана!</strong>
+          <span>Ова е demo процес за проектната задача.</span>
+        </div>
+
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<div id="cookie-banner" class="cookie-banner">
+  <div class="cookie-inner">
+    <p>Оваа веб-страница користи cookies за подобро корисничко искуство.</p>
+    <div class="cookie-actions">
+      <button id="cookie-settings">Поставки</button>
+      <button id="cookie-decline">Одбиј</button>
+      <button id="cookie-accept" class="accept">Прифати</button>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="js/translations.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+
+</body>
+</html>

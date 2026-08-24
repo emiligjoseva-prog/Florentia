@@ -1,0 +1,164 @@
+@media(max-width:1100px){
+    .main-nav{gap:12px}
+    .main-nav a{font-size:.68rem}
+    .category-grid{grid-template-columns:repeat(2,1fr)}
+    .product-grid{grid-template-columns:repeat(3,1fr)}
+    .team-grid{grid-template-columns:repeat(2,1fr)}
+    .blog-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:900px){
+    .nav-toggle{display:block}
+    .main-nav{
+        position:absolute;
+        left:20px;
+        right:20px;
+        top:78px;
+        background:#fff;
+        border-radius:20px;
+        padding:18px;
+        box-shadow:var(--shadow);
+        display:none;
+        flex-direction:column;
+        align-items:stretch;
+        z-index:10
+    }
+    .main-nav.open{display:flex}
+    .nav-tools{margin-left:auto}
+    .hero-grid,
+    .story-grid,
+    .builder-grid,
+    .form-layout,
+    .contact-layout,
+    .checkout-layout,
+    .baby-grid,
+    .modal-grid{
+        grid-template-columns:1fr
+    }
+    .hero-grid{
+        gap:35px
+    }
+    .hero-card{height:560px}
+    .hero-note{
+        left:20px;
+        bottom:20px
+    }
+    .story-image{
+        height:500px
+    }
+    .builder-preview,
+    .wedding-art{
+        min-height:450px
+    }
+    .modal-grid>img{
+        height:360px
+    }
+    .newsletter{
+        flex-direction:column;
+        align-items:flex-start
+    }
+}
+
+@media(max-width:700px){
+    .container{width:min(100% - 28px,1180px)}
+    .section{padding:75px 0}
+    .page-hero{padding:70px 0 55px}
+    .nav-wrap{height:74px}
+    .brand small{display:none}
+    .nav-tools{gap:1px}
+    .lang-switch{display:none}
+    .hero{min-height:auto}
+    .hero-grid{padding:55px 0}
+    h1{font-size:clamp(3rem,17vw,5rem)}
+    h2{font-size:clamp(2.3rem,12vw,3.7rem)}
+    .hero-card{height:470px}
+    .mini-strip{
+        grid-template-columns:1fr;
+    }
+    .mini{
+        border-right:0;
+        border-bottom:1px solid var(--line)
+    }
+    .mini:last-child{border-bottom:0}
+    .section-head{
+        display:block
+    }
+    .section-head>p{
+        margin-top:15px
+    }
+    .category-grid,
+    .product-grid,
+    .testimonials,
+    .team-grid,
+    .blog-grid,
+    .gallery-grid{
+        grid-template-columns:1fr
+    }
+    .category-card{
+        min-height:410px
+    }
+    .product-grid{
+        gap:15px
+    }
+    .quiz-grid,
+    .builder-options,
+    .checks,
+    .form-grid,
+    .stats{
+        grid-template-columns:1fr
+    }
+    .quiz{
+        padding:28px
+    }
+    .story-points{
+        grid-template-columns:1fr
+    }
+    .flower-day{
+        grid-template-columns:1fr
+    }
+    .flower-day img{
+        min-height:300px
+    }
+    .flower-day>div{
+        padding:35px
+    }
+    .gallery-grid{
+        grid-auto-rows:auto
+    }
+    .gallery-item,
+    .gallery-tall,
+    .gallery-wide{
+        grid-column:auto;
+        grid-row:auto;
+        height:300px
+    }
+    .newsletter{
+        padding:30px
+    }
+    .newsletter form{
+        flex-direction:column
+    }
+    .footer-grid{
+        grid-template-columns:1fr 1fr
+    }
+    .footer-bottom .container{
+        flex-direction:column;
+        gap:10px
+    }
+    .cookie-inner{
+        flex-direction:column;
+        align-items:flex-start
+    }
+    .cookie-actions{
+        width:100%
+    }
+    .cookie-actions button{
+        flex:1
+    }
+    .builder-copy{
+        padding:30px
+    }
+    .baby-products{
+        grid-template-columns:1fr
+    }
+}

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Свадби | Florentia</title>
+  <meta name="description" content="Свадбени букети, аранжмани и целосна цветна декорација од Florentia.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="weddings">
+
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <div class="loader-flower">✿</div>
+    <h3>Florentia</h3>
+    <p>Flowers with a story</p>
+  </div>
+</div>
+
+<div id="site-header"></div>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumbs"><span>Florentia</span><span>→</span><span>Свадби</span></div>
+      <span class="eyebrow">Wedding flowers</span>
+      <h1>Твојот ден.<br>Нашиот цветен потпис.</h1>
+      <p>Создаваме свадбени аранжмани според простор, стил, палета и атмосфера – од bouquet styling до целосна декорација.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="category-grid">
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Свадбен букет">
+          <div class="category-content">
+            <h3>Bridal Bouquets</h3>
+            <p>Невестински букети и букети за деверуши.</p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85" alt="Table decor">
+          <div class="category-content">
+            <h3>Table Styling</h3>
+            <p>Маси, столици и свечени детали.</p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Ceremony decoration">
+          <div class="category-content">
+            <h3>Ceremony</h3>
+            <p>Арки, венци и цветна сценографија.</p>
+          </div>
+        </div>
+
+        <div class="category-card">
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1000&q=85" alt="Wedding flowers">
+          <div class="category-content">
+            <h3>Full Styling</h3>
+            <p>Комплетен floral concept за целата свадба.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+
+      <div class="builder wedding-builder" id="wedding-builder">
+
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Wedding Builder</span>
+            <h2>Замисли го денот.</h2>
+          </div>
+          <p>Направи брза demo проценка и потоа испрати ни ги деталите.</p>
+        </div>
+
+        <div class="builder-grid">
+
+          <div class="builder-copy">
+
+            <div class="option-row">
+              <label for="w-guests">Број на гости</label>
+              <input id="w-guests" type="number" min="1" value="100">
+            </div>
+
+            <div class="option-row">
+              <label for="w-tables">Број на маси</label>
+              <input id="w-tables" type="number" min="1" value="10">
+            </div>
+
+            <div class="option-row">
+              <label for="w-style">Стил</label>
+              <select id="w-style">
+                <option value="classic">Classic</option>
+                <option value="romantic">Romantic</option>
+                <option value="editorial">Editorial</option>
+                <option value="greenery">Greenery</option>
+              </select>
+            </div>
+
+            <div class="builder-total">
+              <span>Demo проценка</span>
+              <strong id="wedding-estimate">0.00 €</strong>
+            </div>
+
+          </div>
+
+          <div class="wedding-art">
+            <div class="wedding-art-inner">
+              <span>Florentia</span>
+              <strong>Your day,<br>in bloom.</strong>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="wedding-request">
+    <div class="container form-layout">
+
+      <div>
+        <span class="eyebrow">Personal proposal</span>
+        <h2>Побарај понуда.</h2>
+        <p>Кажи ни нешто повеќе за свадбата и ќе подготвиме concept според твоите желби.</p>
+      </div>
+
+      <form class="glass-form" data-validate="wedding">
+
+        <div class="form-grid">
+          <div>
+            <label for="w-name">Име</label>
+            <input id="w-name" type="text" required>
+          </div>
+
+          <div>
+            <label for="w-email">Email</label>
+            <input id="w-email" type="email" required>
+          </div>
+
+          <div>
+            <label for="w-phone">Телефон</label>
+            <input id="w-phone" type="tel">
+          </div>
+
+          <div>
+            <label for="w-date">Датум на свадба</label>
+            <input id="w-date" type="date" required>
+          </div>
+
+          <div>
+            <label for="w-location">Локација</label>
+            <input id="w-location" type="text" required>
+          </div>
+
+          <div>
+            <label for="w-guest-count">Број на гости</label>
+            <input id="w-guest-count" type="number" min="1">
+          </div>
+
+          <div>
+            <label for="w-table-count">Број на маси</label>
+            <input id="w-table-count" type="number" min="1">
+          </div>
+
+          <div>
+            <label for="w-decoration">Тип на декорација</label>
+            <select id="w-decoration">
+              <option>Свадбен букет</option>
+              <option>Букети за деверуши</option>
+              <option>Маси</option>
+              <option>Церемонија</option>
+              <option>Комплетна декорација</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="w-colors">Омилени бои</label>
+        <input id="w-colors" type="text" placeholder="Cream, sage, blush...">
+
+        <label for="w-message">Дополнителни барања</label>
+        <textarea id="w-message" rows="5"></textarea>
+
+        <button class="btn btn-dark" type="submit">Побарај понуда</button>
+
+      </form>
+
+    </div>
+  </section>
+
+</main>
+
+<div id="cookie-banner" class="cookie-banner">
+  <div class="cookie-inner">
+    <p>Оваа веб-страница користи cookies за подобро корисничко искуство.</p>
+    <div class="cookie-actions">
+      <button id="cookie-settings">Поставки</button>
+      <button id="cookie-decline">Одбиј</button>
+      <button id="cookie-accept" class="accept">Прифати</button>
+    </div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="js/translations.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+
+</body>
+</html>

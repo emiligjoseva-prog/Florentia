@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="mk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Цвеќе | Florentia</title>
+    <meta name="description" content="Саксиско цвеќе, букети и ружи од Florentia.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="flowers">
+
+<div id="loader" class="loader">
+    <div class="loader-inner">
+        <div class="loader-flower">✿</div>
+        <h3>Florentia</h3>
+        <p>Flowers with a story</p>
+    </div>
+</div>
+
+<div id="site-header"></div>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumbs"><span>Florentia</span><span>→</span><span>Цвеќе</span></div>
+            <span class="eyebrow">The collection</span>
+            <h1>Цвеќе за секој<br>мал голем момент.</h1>
+            <p>Истражи саксиско цвеќе, класични букети и премиум ружи. Секој производ е подготвен за подарок или за твојот простор.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+
+            <div class="toolbar">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Сите</button>
+                    <button class="filter-btn" data-filter="Green">Зелени</button>
+                    <button class="filter-btn" data-filter="Romantic">Романтични</button>
+                    <button class="filter-btn" data-filter="Pastel">Пастелни</button>
+                    <button class="filter-btn" data-filter="Elegant">Елегантни</button>
+                    <button class="filter-btn" data-filter="Colorful">Шарени</button>
+                    <button class="filter-btn" data-filter="Luxury">Luxury</button>
+                </div>
+
+                <input id="productSearch" class="search-field" type="search" data-i18n-placeholder="search" placeholder="Пребарај">
+            </div>
+
+            <div id="productGrid" class="product-grid" data-page-type="flowers"></div>
+
+        </div>
+    </section>
+
+    <section class="section section-soft" id="rose-builder">
+        <div class="container">
+
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Build something personal</span>
+                    <h2>Rose Builder.</h2>
+                </div>
+                <p>Избери број на ружи, боја и детали. Цената се менува динамички.</p>
+            </div>
+
+            <div class="builder">
+                <div class="builder-grid">
+
+                    <div class="builder-preview">
+                        <div id="rose-swatch" class="rose-art" data-color="red"></div>
+                    </div>
+
+                    <div class="builder-copy">
+                        <span class="eyebrow">01 · Customize</span>
+                        <h2>Твојата ружа,<br>твоите правила.</h2>
+
+                        <div class="builder-options">
+
+                            <div class="option-row">
+                                <label for="rose-qty">Број на ружи</label>
+                                <select id="rose-qty">
+                                    <option value="one">1 роза</option>
+                                    <option value="three">3 рози</option>
+                                    <option value="seven">7 рози</option>
+                                    <option value="eleven">11 рози</option>
+                                    <option value="twentyfive">25 рози</option>
+                                    <option value="bouquet">Букет</option>
+                                </select>
+                            </div>
+
+                            <div class="option-row">
+                                <label for="rose-color">Боја</label>
+                                <select id="rose-color">
+                                    <option value="red">Црвена</option>
+                                    <option value="pink">Розова</option>
+                                    <option value="white">Бела</option>
+                                    <option value="yellow">Жолта</option>
+                                    <option value="peach">Праска</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <div class="checks">
+                            <div class="check-card"><label><input type="checkbox" data-addon value="Мече" data-price="12"> Мече +12 €</label></div>
+                            <div class="check-card"><label><input type="checkbox" data-addon value="Чоколадо" data-price="8"> Чоколадо +8 €</label></div>
+                            <div class="check-card"><label><input type="checkbox" data-addon value="Честитка" data-price="3"> Честитка +3 €</label></div>
+                            <div class="check-card"><label><input type="checkbox" data-addon value="Декоративна кутија" data-price="7"> Кутија +7 €</label></div>
+                            <div class="check-card"><label><input type="checkbox" data-addon value="Дополнително украсување" data-price="5"> Украсување +5 €</label></div>
+                        </div>
+
+                        <div class="builder-total">
+                            <div>
+                                <span id="rose-summary">1 роза · Црвена</span>
+                                <strong id="rose-price">12.00 €</strong>
+                            </div>
+                            <button id="rose-add" class="btn btn-dark">Додај во корпа</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-inner">
+        <p>Оваа веб-страница користи cookies за подобро корисничко искуство.</p>
+        <div class="cookie-actions">
+            <button id="cookie-settings">Поставки</button>
+            <button id="cookie-decline">Одбиј</button>
+            <button id="cookie-accept" class="accept">Прифати</button>
+        </div>
+    </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="js/translations.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+
+</body>
+</html>

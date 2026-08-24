@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="mk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Подароци | Florentia</title>
+    <meta name="description" content="Gift boxes, букети и персонализирани подароци од Florentia.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body data-page="gifts">
+
+<div id="loader" class="loader">
+    <div class="loader-inner">
+        <div class="loader-flower">✿</div>
+        <h3>Florentia</h3>
+        <p>Flowers with a story</p>
+    </div>
+</div>
+
+<div id="site-header"></div>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumbs"><span>Florentia</span><span>→</span><span>Подароци</span></div>
+            <span class="eyebrow">Gifting studio</span>
+            <h1>Подарок што<br>кажува нешто.</h1>
+            <p>Комбинирај цвеќе, мече, чоколадо, парфем, порака и premium пакување.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div id="productGrid" class="product-grid" data-page-type="gifts"></div>
+        </div>
+    </section>
+
+    <section class="section section-soft">
+        <div class="container">
+
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Build your own</span>
+                    <h2>Креирај свој подарок.</h2>
+                </div>
+                <p>Основата е 35 €, а секој избран елемент ја менува вкупната цена.</p>
+            </div>
+
+            <div class="builder" id="gift-builder">
+                <div class="builder-grid">
+
+                    <div class="builder-preview gift-preview">
+                        <div class="gift-box-art">
+                            <span>F</span>
+                            <strong>Florentia</strong>
+                            <small>gift studio</small>
+                        </div>
+                    </div>
+
+                    <div class="builder-copy">
+
+                        <div class="checks gift-checks">
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Bouquet" data-price="25">
+                                    Букет +25 €
+                                </label>
+                            </div>
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Мече" data-price="12">
+                                    Мече +12 €
+                                </label>
+                            </div>
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Чоколадо" data-price="8">
+                                    Чоколадо +8 €
+                                </label>
+                            </div>
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Парфем" data-price="30">
+                                    Парфем +30 €
+                                </label>
+                            </div>
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Честитка" data-price="3">
+                                    Честитка +3 €
+                                </label>
+                            </div>
+
+                            <div class="check-card">
+                                <label>
+                                    <input type="checkbox" data-gift-item value="Premium Packaging" data-price="10">
+                                    Premium Packaging +10 €
+                                </label>
+                            </div>
+
+                        </div>
+
+                        <div class="builder-total">
+
+                            <div>
+                                <span id="gift-summary">Избери елементи за својот подарок</span>
+                                <strong id="gift-price">35.00 €</strong>
+                            </div>
+
+                            <button id="gift-add" class="btn btn-dark">Додај во корпа</button>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container baby-section">
+
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">For little beginnings</span>
+                    <h2>За новороденче.</h2>
+                </div>
+                <p>Персонализирај го подарокот со име и порака.</p>
+            </div>
+
+            <div class="baby-grid">
+
+                <div class="baby-form glass-form">
+
+                    <label for="baby-name">Име на бебето</label>
+                    <input id="baby-name" type="text" placeholder="Sofia">
+
+                    <label for="baby-message">Порака</label>
+                    <textarea id="baby-message" rows="5" placeholder="Добредојде на светот..."></textarea>
+
+                    <div class="baby-products">
+                        <a href="flowers.html" class="baby-card">
+                            <span>Baby Girl Box</span>
+                            <strong>54 €</strong>
+                        </a>
+                        <a href="flowers.html" class="baby-card">
+                            <span>Baby Boy Box</span>
+                            <strong>54 €</strong>
+                        </a>
+                        <a href="flowers.html" class="baby-card">
+                            <span>Neutral Baby Box</span>
+                            <strong>56 €</strong>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div id="baby-preview" class="baby-preview"></div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<div id="cookie-banner" class="cookie-banner">
+    <div class="cookie-inner">
+        <p>Оваа веб-страница користи cookies за подобро корисничко искуство.</p>
+        <div class="cookie-actions">
+            <button id="cookie-settings">Поставки</button>
+            <button id="cookie-decline">Одбиј</button>
+            <button id="cookie-accept" class="accept">Прифати</button>
+        </div>
+    </div>
+</div>
+
+<div id="site-footer"></div>
+
+<script src="js/translations.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validation.js"></script>
+
+</body>
+</html>
